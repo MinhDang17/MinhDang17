@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" style="margin-right: 10px;">
-  Hi there! I'm [Your Name]
+  Hi there! I'm Truong Minh Dang
 </h1>
 
 <p align="center">
@@ -24,9 +24,9 @@ To that end, I am building a strong foundation in **Data Science** and **Machine
 <br>
 
 - 🌱 I’m currently learning: **Predictive Modeling** (with Scikit-learn) and **Deep Learning** concepts.
-- 🔭 I’m working on: [Describe a project you're building, e.g., "Analyzing SEM images with Python", "Predicting Polymer tensile strength"].
-- 💬 Ask me about: Anything related to Python, Pandas, or materials characterization techniques!
-- 📫 How to reach me: [Your-Email@example.com]
+- 🔭 I’m working on: Optimizing energy consumption for a Hydrogen Fuel Cell power system in UAV applications.
+- 💬 Ask me about: Anything related to Python, Pandas,  or materials characterization techniques!
+- 📫 How to reach me: minhdangnt174@gmail.com
 
 ---
 
@@ -61,25 +61,16 @@ These are the tools and technologies I'm focused on.
 
 ---
 
-### 📈 My GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&locale=en&theme=merko" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&langs_count=7&theme=merko" alt="Top Languages"/>
-</p>
-
----
-
 ### 📫 Let's Connect!
 
 I'm always open to discussing new projects, ideas, or opportunities.
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/tr%C6%B0%C6%A1ng-minh-%C4%91%C4%83ng-d17/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   
-  <a href="mailto:YOUR-EMAIL@example.com" target="_blank">
+  <a href="mailto:minhdangnt174@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </p>
